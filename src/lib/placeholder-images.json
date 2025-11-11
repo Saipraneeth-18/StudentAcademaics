@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user1",
+      "description": "Portrait of Dr. Evelyn Reed",
+      "imageUrl": "https://images.unsplash.com/photo-1746880223690-359948154c53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMHByb2Zlc3NvcnxlbnwwfHx8fDE3NjA3NzI2NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman professor"
+    },
+    {
+      "id": "user2",
+      "description": "Portrait of Dr. Samuel Chen",
+      "imageUrl": "https://images.unsplash.com/photo-1720876479426-0af25ea0ee69?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBwcm9mZXNzb3J8ZW58MHx8fHwxNzYwNzc5MDIxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man professor"
+    },
+    {
+      "id": "user3",
+      "description": "Portrait of Prof. Anya Sharma",
+      "imageUrl": "https://images.unsplash.com/photo-1593677588814-08ba8620d58a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGFydGlzdHxlbnwwfHx8fDE3NjA3NzkwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman artist"
+    },
+    {
+      "id": "user4",
+      "description": "Portrait of Dr. Ben Carter",
+      "imageUrl": "https://images.unsplash.com/photo-1630959305606-3123a081dada?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzY2llbnRpc3R8ZW58MHx8fHwxNzYwNzc5MDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scientist"
+    },
+    {
+      "id": "user5",
+      "description": "Portrait of Prof. Chloe Davis",
+      "imageUrl": "https://images.unsplash.com/photo-1566729478121-6e17bae7a2ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwcm9mZXNzb3IlMjBsaWJyYXJ5fGVufDB8fHx8MTc2MDc3OTAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professor library"
+    },
+    {
+      "id": "user6",
+      "description": "Portrait of Dr. Marcus Webb",
+      "imageUrl": "https://images.unsplash.com/photo-1613181013804-1dcba09e6a9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxtYW4lMjBidXNpbmVzc3xlbnwwfHx8fDE3NjA3NjUyNTd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man business"
+    },
+    {
+      "id": "user7",
+      "description": "Portrait of Prof. Lena Petrova",
+      "imageUrl": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGRpcmVjdG9yfGVufDB8fHx8MTc2MDc3OTAyMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman director"
+    },
+    {
+      "id": "user8",
+      "description": "Portrait of Dr. Kenji Tanaka",
+      "imageUrl": "https://images.unsplash.com/photo-1555435025-50327a5e4a7a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhc2lhbiUyMHByb2Zlc3NvcnxlbnwwfHx8fDE3NjA3NzkwMjJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "asian professor"
+    }
+  ]
+}
